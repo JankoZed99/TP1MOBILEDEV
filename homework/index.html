@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>TP API REST</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h1>TP API REST</h1>
+
+  <section>
+    <h2>Liste de Tâches</h2>
+
+    <form id="taskForm">
+      <input type="text" id="taskInput" placeholder="Nouvelle tâche..." required>
+      <button type="submit">Ajouter</button>
+    </form>
+
+    <ul id="taskList"></ul>
+    <p id="taskMessage"></p>
+  </section>
+
+  <section>
+    <h2>Images de Chiens</h2>
+
+    <input type="text" id="searchBreed" placeholder="Rechercher une race...">
+
+    <select id="breedSelect">
+      <option value="">-- Choisir une race --</option>
+    </select>
+
+    <div id="dogImages" class="grid"></div>
+  </section>
+
+  <section>
+    <h2>Convertisseur de Devises</h2>
+
+    <form id="currencyForm">
+      <input type="number" id="amount" placeholder="Montant" required>
+
+      <select id="fromCurrency"></select>
+      <select id="toCurrency"></select>
+
+      <button type="submit">Convertir</button>
+    </form>
+
+    <p id="result"></p>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
